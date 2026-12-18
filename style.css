@@ -1,0 +1,119 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+}
+
+.house {
+    position: relative;
+    width: 100vw;
+    height: 100vh;
+}
+
+.house img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: fill;
+    display: block;
+}
+
+/* Main dollhouse: Bedroom clickable area */
+.emptyUP {
+    position: absolute;
+    top: 0%;
+    left: 0%;
+    width: 100%;
+    height: 36%;
+    z-index: 2;
+}
+
+/* Main dollhouse: Second floor and kitchen */
+.emptyDown {
+    position: absolute;
+    top: 36%;
+    left: 0%;
+    width: 100%;
+    height: 64%;
+    z-index: 2;
+}
+
+/* Full-page clickable pictures */
+.house a.page-link {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: block;
+    z-index: 2;
+}
+
+/* Second floor - upper part */
+.second-floor-link {
+    position: absolute;
+    top: 0%;
+    left: 0%;
+    width: 100%;
+    height: 48%;
+    z-index: 3;
+}
+
+/* First floor - lower part */
+.first-floor-link {
+    position: absolute;
+    top: 48%;
+    left: 0%;
+    width: 100%;
+    height: 52%;
+    z-index: 3;
+}
+
+/* Living room clickable area */
+.LR1-link {
+    position: absolute;
+    top: 0%;
+    left: 0%;
+    width: 58%;
+    height: 100%;
+    z-index: 3;
+}
+
+/* Toilet clickable area */
+.toilet1-link {
+    position: absolute;
+    top: 0%;
+    left: 58%;
+    width: 42%;
+    height: 100%;
+    z-index: 3;
+}
+
+/* Stairs clickable area */
+.stairs1-link {
+    position: absolute;
+    top: 0%;
+    left: 0%;
+    width: 27%;
+    height: 100%;
+    z-index: 3;
+}
+
+/* Kitchen clickable area */
+.K1-link {
+    position: absolute;
+    top: 0%;
+    left: 27%;
+    width: 73%;
+    height: 100%;
+    z-index: 3;
+}
